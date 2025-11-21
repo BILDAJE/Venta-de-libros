@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Compra de libros</title>
+</head>
+<body>
+
+    <h1>Tienda de Libros</h1>
+
+    <p><b>Saldo disponible:</b> <span id="saldo">100</span> €</p>
+
+   
+    <label>Selecciona un libro:
+        <select id="libro">
+            <option value="libro1">Comunidad del Anillo - 15€</option>
+            <option value="libro2">Las Dos Torres - 20€</option>
+            <option value="libro3">El Retorno del Rey - 35€</option>
+        </select>
+    </label>
+
+    <br><br>
+
+    <label>
+        
+    Cantidad: <input type="number" id="cantidad">
+    
+    </label>
+
+    <br><br>
+
+    <label>    
+        <input type="checkbox" id="terminos"> Acepto los términos y condiciones de la tienda        
+    </label>
+
+    <br><br>
+
+    <button onclick="agregar()">Agregar</button>
+
+    <h3>Carrito:</h3>
+    
+    <ul id="lista"></ul>
+
+    <script src="java.js"></script>
+
+</body>
+</html>
